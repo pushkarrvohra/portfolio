@@ -1,5 +1,5 @@
-import { projects, bySlug } from './projects.js?v=6';
-import { COVERS, MEDIA, statusColor, slotMarkup } from './venture-assets.js?v=6';
+import { projects, bySlug } from './projects.js?v=7';
+import { COVERS, MEDIA, statusColor, slotMarkup } from './venture-assets.js?v=7';
 
 const params = new URLSearchParams(window.location.search);
 const slug = params.get('slug') || 'vecta-network';

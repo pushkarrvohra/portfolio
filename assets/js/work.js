@@ -1,5 +1,5 @@
-import { projects } from './projects.js?v=6';
-import { LOGOS, COVERS, statusColor, initials } from './venture-assets.js?v=6';
+import { projects } from './projects.js?v=7';
+import { LOGOS, COVERS, statusColor, initials } from './venture-assets.js?v=7';
 
 const FILTERS = ['All', 'Financial Infrastructure', 'Tokenization', 'Blockchain', 'Artificial Intelligence', 'Conceptual', 'Previous Ventures'];
 

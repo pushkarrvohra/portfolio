@@ -1,5 +1,5 @@
-import { projects } from './projects.js?v=6';
-import { COVERS, statusColor, slotMarkup } from './venture-assets.js?v=6';
+import { projects } from './projects.js?v=7';
+import { COVERS, statusColor, slotMarkup } from './venture-assets.js?v=7';
 
 const gridEl = document.getElementById('home-work-grid');
 const metaEl = document.getElementById('home-work-meta');

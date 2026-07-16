@@ -4,6 +4,7 @@ export const LOGOS = {
   'express-protocol': 'assets/img/logos/express-protocol.jpg',
   'unitymarket': 'assets/img/logos/unitymarket.jpg',
   'vecta-network': 'assets/img/logos/vecta.png',
+  'chameleon': 'assets/img/logos/chameleon.png',
 };
 
 export const COVERS = {

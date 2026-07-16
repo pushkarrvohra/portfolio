@@ -181,6 +181,22 @@ export const projects = [
     contribution: ["Technical Specialist", "Product engineering", "Blockchain integration"],
     lessons: [], metrics: [], links: [],
     related: ["blockslab", "pandora-finance"]
+  },
+  {
+    slug: "chameleon", name: "Chameleon", order: 12, featured: true,
+    tagline: "A self-correcting Layer 1 blockchain that replaces absolute immutability with governed, cryptographic correction.",
+    category: "Blockchain Infrastructure",
+    categories: ["Blockchain", "DeFi", "Artificial Intelligence", "Regulatory Compliance"],
+    status: "Conceptual", role: "Founder", year: "2026",
+    summary: "Tamper-evident to everyone, editable by no one alone, accountable forever.",
+    overview: "Chameleon is a Layer 1 blockchain that replaces blind immutability with governed, cryptographically accountable correction — using chameleon hash cryptography, a dual-plane consensus mechanism, and an AI sentinel layer that detects errors and proposes corrections that only decentralized, human-plus-cryptographic consensus can execute.",
+    problem: "Absolute immutability has become a liability: regulators now require erasure and rectification of on-chain personal data, $17B was lost to unrecoverable hacks and scams in 2025 alone, and tokenized real-world assets drift from reality the moment they're minted with no protocol-native way to reconcile them.",
+    insight: "Absolute, ungoverned immutability is the wrong default. What institutions actually want is tamper-evidence plus due process: nothing can be changed silently, but anything can be corrected accountably — and AI should propose corrections, never execute them alone.",
+    solution: "A dual-plane architecture — a fast append plane for ordinary transactions, and a deliberately slow, public correction plane requiring a bonded proposal, a time-locked challenge window, a tri-cameral vote and threshold execution — governed by a new consensus design, Proof of Adaptive Integrity (PoAI).",
+    howItWorks: ["Correction proposal filed and bonded", "Public, time-locked challenge window", "Tri-cameral vote: validators, domain jury, policy gate", "Threshold execution via multi-party computation", "Permanent \"scar\" recorded and anchored to Bitcoin and Ethereum"],
+    contribution: ["Founder", "Protocol design (Proof of Adaptive Integrity)", "Whitepaper authorship", "Cryptographic architecture"],
+    lessons: [], metrics: [], links: [],
+    related: ["aconomy", "vecta-network"]
   }
 ];
 
