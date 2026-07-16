@@ -1,6 +1,7 @@
-import { projects } from './projects.js?v=5';
+import { projects } from './projects.js?v=6';
+import { LOGOS, COVERS, statusColor, initials } from './venture-assets.js?v=6';
 
-const FILTERS = ['All', 'Financial Infrastructure', 'Tokenization', 'Blockchain', 'Artificial Intelligence', 'Previous Ventures'];
+const FILTERS = ['All', 'Financial Infrastructure', 'Tokenization', 'Blockchain', 'Artificial Intelligence', 'Conceptual', 'Previous Ventures'];
 
 const CATEGORY_GROUPS = {
   'Financial Infrastructure': ['Stablecoins', 'Banking', 'Payments', 'Financial Infrastructure', 'Financial Technology'],
@@ -9,25 +10,10 @@ const CATEGORY_GROUPS = {
   'Artificial Intelligence': ['Artificial Intelligence'],
 };
 
-const statusColor = (s) => (s === 'Active' ? 'var(--green)' : s === 'Developing' ? 'var(--slate)' : 'var(--slate-light)');
-
-const initials = (name) => name.split(' ').map((w) => w[0]).join('').slice(0, 2).toUpperCase();
-
-const LOGOS = {
-  'aconomy': 'assets/img/logos/aconomy.png',
-  'pandora-finance': 'assets/img/logos/pandora.jpg',
-  'express-protocol': 'assets/img/logos/express-protocol.jpg',
-  'unitymarket': 'assets/img/logos/unitymarket.jpg',
-  'vecta-network': 'assets/img/logos/vecta.png',
-};
-
-const COVERS = {
-  'aconomy': 'assets/img/covers/aconomy-cover.png',
-};
-
 function matches(p, filter) {
   if (filter === 'All') return true;
   if (filter === 'Previous Ventures') return p.status === 'Previous Venture';
+  if (filter === 'Conceptual') return p.status === 'Conceptual';
   const group = CATEGORY_GROUPS[filter];
   return group ? p.categories.some((c) => group.includes(c)) : true;
 }

@@ -317,75 +317,79 @@ main {
   letter-spacing: 0.06em;
 }
 
-.work-grid {
+.work-cards-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 14px;
-  grid-auto-rows: 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
 }
 
-@media (max-width: 900px) {
-  .work-grid { grid-template-columns: repeat(3, 1fr); }
-}
-
-@media (max-width: 560px) {
-  .work-grid { grid-template-columns: repeat(2, 1fr); }
-}
-
-.work-tile {
+.work-card {
   position: relative;
-  border-radius: 18px;
+  border-radius: 24px;
   background: var(--cream);
   box-shadow: var(--shadow-out-sm);
-  aspect-ratio: 1;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 10px;
   transition: box-shadow .2s cubic-bezier(0.22, 1, 0.36, 1), transform .2s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.work-tile:hover { box-shadow: var(--shadow-in); transform: scale(0.985); }
-.work-tile:active { box-shadow: var(--shadow-in-active); transform: scale(0.97); }
+.work-card:hover { box-shadow: var(--shadow-in); transform: scale(0.99); }
+.work-card:active { box-shadow: var(--shadow-in-active); transform: scale(0.98); }
 
-.work-tile .logo {
-  width: 44px; height: 44px;
-  border-radius: 50%;
-  background: var(--cream);
-  box-shadow: 4px 4px 9px rgba(33, 32, 26, 0.16), -3px -3px 8px rgba(255, 255, 255, 0.9), inset 0 1px 1px rgba(255, 255, 255, 0.6);
+.work-card .work-card-cover {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 0;
+}
+
+.work-card-body {
+  padding: 20px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.work-card-top {
   display: flex;
   align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  font-size: 13px;
-  font-weight: 800;
-  color: var(--green);
+  justify-content: space-between;
+  gap: 10px;
 }
 
-.work-tile .logo img { width: 100%; height: 100%; object-fit: contain; padding: 7px; box-sizing: border-box; border-radius: 50%; }
+.work-card-top h3 { font-size: 19px; font-weight: 800; letter-spacing: -0.015em; margin: 0; color: var(--ink); }
 
-.work-tile .name { font-size: 12px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.2; color: var(--ink); text-align: center; }
-.work-tile .status { font-size: 8.5px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-dimmer); margin-top: 3px; text-align: center; }
-
-.work-tile.view-all {
-  gap: 8px;
-  transition: box-shadow .2s cubic-bezier(0.22, 1, 0.36, 1), transform .2s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.work-tile.view-all .arrow {
-  width: 32px; height: 32px;
+.work-card-arrow {
+  width: 30px; height: 30px;
   border-radius: 50%;
   background: var(--green);
   color: var(--paper);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 14px;
+  font-size: 13px;
+  flex-shrink: 0;
+  transition: transform .2s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.work-tile.view-all span.label { font-weight: 700; font-size: 12px; }
+.work-card:hover .work-card-arrow { transform: translateX(3px); }
+
+.work-card-meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.work-card-meta .year { font-size: 12px; font-weight: 600; color: var(--ink-dimmer); }
+.work-card-meta .status-pill { font-size: 11px; font-weight: 700; border-radius: 999px; padding: 3px 11px; border: 1px solid; }
+
+.work-card-desc { font-size: 14px; line-height: 1.55; color: var(--ink-dim); margin: 0; }
+
+.work-card-viewall {
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 40px 20px;
+}
+
+.work-card-viewall .work-card-arrow { width: 40px; height: 40px; font-size: 16px; }
+.work-card-viewall .label { font-weight: 700; font-size: 15px; color: var(--ink); }
 
 /* ============ what I work on ============ */
 .work-on-row { display: flex; flex-wrap: wrap; gap: 20px; }

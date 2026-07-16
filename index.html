@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pushkar Vohra | Technology Entrepreneur and Product Builder</title>
 <meta name="description" content="Pushkar Vohra is a Dubai-based technology entrepreneur building across stablecoins, tokenized real-world assets, blockchain infrastructure and artificial intelligence.">
-<link rel="stylesheet" href="assets/css/style.css?v=5">
+<link rel="stylesheet" href="assets/css/style.css?v=6">
 </head>
 <body>
 
@@ -65,42 +65,9 @@
     <div>
       <div class="section-head">
         <h2>Selected Work</h2>
-        <span class="meta">◉ 7 FEATURED · 11 VENTURES</span>
+        <span class="meta" id="home-work-meta">◉ 7 FEATURED · 11 VENTURES</span>
       </div>
-      <div class="work-grid">
-        <a href="project.html?slug=vecta-network" class="work-tile">
-          <div class="logo"><img src="assets/img/logos/vecta.png" alt="Vecta Network logo"></div>
-          <div><div class="name">Vecta Network</div><div class="status">Developing</div></div>
-        </a>
-        <a href="project.html?slug=aconomy" class="work-tile">
-          <div class="logo"><img src="assets/img/logos/aconomy.png" alt="Aconomy logo"></div>
-          <div><div class="name">Aconomy</div><div class="status">Active</div></div>
-        </a>
-        <a href="project.html?slug=pandora-finance" class="work-tile">
-          <div class="logo"><img src="assets/img/logos/pandora.jpg" alt="Pandora Finance logo"></div>
-          <div><div class="name">Pandora Finance</div><div class="status">Previous Venture</div></div>
-        </a>
-        <a href="project.html?slug=social-x-ray" class="work-tile">
-          <div class="logo">SX</div>
-          <div><div class="name">Social X-Ray</div><div class="status">Developing</div></div>
-        </a>
-        <a href="project.html?slug=sia" class="work-tile">
-          <div class="logo">S</div>
-          <div><div class="name">SIA</div><div class="status">Developing</div></div>
-        </a>
-        <a href="project.html?slug=unitymarket" class="work-tile">
-          <div class="logo"><img src="assets/img/logos/unitymarket.jpg" alt="UnityMarket logo"></div>
-          <div><div class="name">UnityMarket</div><div class="status">Active</div></div>
-        </a>
-        <a href="project.html?slug=dpp-company" class="work-tile">
-          <div class="logo">TD</div>
-          <div><div class="name">The DPP Company</div><div class="status">Developing</div></div>
-        </a>
-        <a href="work.html" class="work-tile view-all">
-          <span class="arrow">→</span>
-          <span class="label">View All</span>
-        </a>
-      </div>
+      <div class="work-cards-grid" id="home-work-grid"></div>
     </div>
 
     <!-- WHAT I WORK ON + STATS -->
@@ -147,7 +114,7 @@
         <div class="stat-card"><div class="value">2017</div><div class="label">Entered blockchain</div></div>
         <div class="stat-card"><div class="value green">$2.4M</div><div class="label">Pandora seed capital</div></div>
         <div class="stat-card"><div class="value">TEDx</div><div class="label">Speaker</div></div>
-        <div class="stat-card"><div class="value">11</div><div class="label">Ventures built</div></div>
+        <div class="stat-card"><div class="value" id="ventures-built-stat">11</div><div class="label">Ventures built</div></div>
       </div>
     </div>
 
@@ -234,6 +201,7 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=5"></script>
+<script src="assets/js/main.js?v=6"></script>
+<script type="module" src="assets/js/home-work.js?v=6"></script>
 </body>
 </html>

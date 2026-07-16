@@ -1,38 +1,11 @@
-import { projects, bySlug } from './projects.js?v=5';
+import { projects, bySlug } from './projects.js?v=6';
+import { COVERS, MEDIA, statusColor, slotMarkup } from './venture-assets.js?v=6';
 
 const params = new URLSearchParams(window.location.search);
 const slug = params.get('slug') || 'vecta-network';
 const p = bySlug(slug) || projects[0];
 
 document.title = p.name + ' | Pushkar Vohra';
-
-const statusColor = (s) => (s === 'Active' ? 'var(--green)' : s === 'Developing' ? 'var(--slate)' : 'var(--slate-light)');
-const initials = (name) => name.split(' ').map((w) => w[0]).join('').slice(0, 2).toUpperCase();
-
-const LOGOS = {
-  'aconomy': 'assets/img/logos/aconomy.png',
-  'pandora-finance': 'assets/img/logos/pandora.jpg',
-  'express-protocol': 'assets/img/logos/express-protocol.jpg',
-  'unitymarket': 'assets/img/logos/unitymarket.jpg',
-  'vecta-network': 'assets/img/logos/vecta.png',
-};
-
-const COVERS = {
-  'aconomy': 'assets/img/covers/aconomy-cover.png',
-};
-
-const MEDIA = {
-  'aconomy': ['assets/img/covers/aconomy-media-1.webp', 'assets/img/covers/aconomy-media-2.png'],
-};
-
-function slotMarkup(slug, name, { big } = {}) {
-  const logo = LOGOS[slug];
-  if (logo) {
-    const size = big ? '120px' : '96px';
-    return `<img src="${logo}" alt="${name} logo" style="width:${size};height:${size};object-fit:contain">`;
-  }
-  return `<span class="mark">${initials(name)}</span>`;
-}
 
 const sorted = [...projects].sort((a, b) => a.order - b.order);
 const idx = sorted.findIndex((x) => x.slug === p.slug);
