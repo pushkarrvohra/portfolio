@@ -1,4 +1,4 @@
-import { projects } from './projects.js';
+import { projects } from './projects.js?v=4';
 
 const FILTERS = ['All', 'Financial Infrastructure', 'Tokenization', 'Blockchain', 'Artificial Intelligence', 'Previous Ventures'];
 

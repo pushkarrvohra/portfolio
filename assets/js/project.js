@@ -1,4 +1,4 @@
-import { projects, bySlug } from './projects.js';
+import { projects, bySlug } from './projects.js?v=4';
 
 const params = new URLSearchParams(window.location.search);
 const slug = params.get('slug') || 'vecta-network';
