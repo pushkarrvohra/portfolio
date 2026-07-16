@@ -2,6 +2,7 @@ export const projects = [
   {
     slug: "vecta-network", name: "Vecta Network", order: 1, featured: true,
     tagline: "A neutral settlement mesh for institutional stablecoin redemption.",
+    brandLine: "Universal Settlement Mesh",
     category: "Financial Infrastructure",
     categories: ["Stablecoins", "Banking", "Payments", "Financial Infrastructure"],
     status: "Developing", role: "Founder and Product Lead", year: "2025",

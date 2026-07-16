@@ -1,4 +1,4 @@
-import { projects, bySlug } from './projects.js?v=4';
+import { projects, bySlug } from './projects.js?v=5';
 
 const params = new URLSearchParams(window.location.search);
 const slug = params.get('slug') || 'vecta-network';
@@ -14,6 +14,7 @@ const LOGOS = {
   'pandora-finance': 'assets/img/logos/pandora.jpg',
   'express-protocol': 'assets/img/logos/express-protocol.jpg',
   'unitymarket': 'assets/img/logos/unitymarket.jpg',
+  'vecta-network': 'assets/img/logos/vecta.png',
 };
 
 const COVERS = {

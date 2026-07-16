@@ -1,4 +1,4 @@
-import { projects } from './projects.js?v=4';
+import { projects } from './projects.js?v=5';
 
 const FILTERS = ['All', 'Financial Infrastructure', 'Tokenization', 'Blockchain', 'Artificial Intelligence', 'Previous Ventures'];
 
@@ -18,6 +18,7 @@ const LOGOS = {
   'pandora-finance': 'assets/img/logos/pandora.jpg',
   'express-protocol': 'assets/img/logos/express-protocol.jpg',
   'unitymarket': 'assets/img/logos/unitymarket.jpg',
+  'vecta-network': 'assets/img/logos/vecta.png',
 };
 
 const COVERS = {
