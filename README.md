@@ -16,16 +16,26 @@ Any static file server works; there is no backend.
 ## Structure
 
 ```
-index.html          Home page
-assets/css/style.css design system + page styles
-assets/js/main.js    mobile nav toggle
-assets/js/projects.js venture/project data (source for Selected Work + future pages)
+index.html            Home page
+work.html             Work — filterable venture list
+project.html          Case study page, reads ?slug= (e.g. project.html?slug=aconomy)
+about.html            About
+ideas.html            Ideas / writing
+speaking.html         Speaking
+contact.html          Contact form (mailto fallback, no backend)
+assets/css/style.css  design system + page styles
+assets/js/main.js     mobile nav toggle (shared by all pages)
+assets/js/projects.js venture/project data, source of truth for Work/Project/Home
+assets/js/work.js     Work page filtering + rendering
+assets/js/project.js  Project page rendering from the slug in the query string
+assets/js/contact.js  contact form validation + mailto handoff
 assets/fonts/         Archivo variable font (self-hosted woff2)
-assets/img/           portrait photos
+assets/img/           portrait photos and venture logos
 ```
 
 ## Status
 
-Only the Home page (`index.html`) is implemented. The nav and footer link to
-Work, About, Ideas, Speaking and Contact pages that don't exist yet — those
-are follow-up work.
+All pages are implemented. Venture cover images and Project page media use a
+tasteful placeholder tile (no real product photography exists yet) — swap in
+real screenshots under `assets/img/` and update `work.js`/`project.js` when
+available. Social links (LinkedIn, X) and the contact email are placeholders.
