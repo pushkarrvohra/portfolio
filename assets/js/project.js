@@ -9,6 +9,30 @@ document.title = p.name + ' | Pushkar Vohra';
 const statusColor = (s) => (s === 'Active' ? 'var(--green)' : s === 'Developing' ? 'var(--slate)' : 'var(--slate-light)');
 const initials = (name) => name.split(' ').map((w) => w[0]).join('').slice(0, 2).toUpperCase();
 
+const LOGOS = {
+  'aconomy': 'assets/img/logos/aconomy.png',
+  'pandora-finance': 'assets/img/logos/pandora.jpg',
+  'express-protocol': 'assets/img/logos/express-protocol.jpg',
+  'unitymarket': 'assets/img/logos/unitymarket.jpg',
+};
+
+const COVERS = {
+  'aconomy': 'assets/img/covers/aconomy-cover.png',
+};
+
+const MEDIA = {
+  'aconomy': ['assets/img/covers/aconomy-media-1.webp', 'assets/img/covers/aconomy-media-2.png'],
+};
+
+function slotMarkup(slug, name, { big } = {}) {
+  const logo = LOGOS[slug];
+  if (logo) {
+    const size = big ? '120px' : '96px';
+    return `<img src="${logo}" alt="${name} logo" style="width:${size};height:${size};object-fit:contain">`;
+  }
+  return `<span class="mark">${initials(name)}</span>`;
+}
+
 const sorted = [...projects].sort((a, b) => a.order - b.order);
 const idx = sorted.findIndex((x) => x.slug === p.slug);
 const prev = sorted[(idx - 1 + sorted.length) % sorted.length];
@@ -101,12 +125,15 @@ if (verifiedMetrics.length) {
   `);
 }
 
+const media = MEDIA[p.slug];
 sections.push(`
   <div>
     <h2 class="case-flow-heading"><span class="dot">◉</span> Media</h2>
     <div class="case-media-grid">
-      <div class="media-slot"><span class="mark">${initials(p.name)}</span></div>
-      <div class="media-slot"><span class="mark">${initials(p.name)}</span></div>
+      ${media
+        ? media.map((src) => `<div class="media-slot"><img src="${src}" alt="${p.name} product screenshot" style="width:100%;height:100%;object-fit:cover"></div>`).join('')
+        : `<div class="media-slot">${slotMarkup(p.slug, p.name, { big: true })}</div><div class="media-slot">${slotMarkup(p.slug, p.name, { big: true })}</div>`
+      }
     </div>
   </div>
 `);
@@ -143,7 +170,11 @@ document.getElementById('case-root').innerHTML = `
         <div><div class="label">Status</div><div class="value">${p.status}</div></div>
         ${site && site.url ? `<div><div class="label">Website</div><a href="${site.url}" target="_blank" rel="noopener noreferrer" class="value link-value">${site.label} ↗</a></div>` : ''}
       </div>
-      <div class="case-cover media-slot"><span class="mark">${initials(p.name)}</span></div>
+      <div class="case-cover media-slot">${
+        COVERS[p.slug]
+          ? `<img src="${COVERS[p.slug]}" alt="${p.name} product screenshot" style="width:100%;height:100%;object-fit:cover">`
+          : slotMarkup(p.slug, p.name, { big: true })
+      }</div>
     </div>
   </section>
 

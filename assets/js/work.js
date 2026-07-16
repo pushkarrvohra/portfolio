@@ -13,6 +13,17 @@ const statusColor = (s) => (s === 'Active' ? 'var(--green)' : s === 'Developing'
 
 const initials = (name) => name.split(' ').map((w) => w[0]).join('').slice(0, 2).toUpperCase();
 
+const LOGOS = {
+  'aconomy': 'assets/img/logos/aconomy.png',
+  'pandora-finance': 'assets/img/logos/pandora.jpg',
+  'express-protocol': 'assets/img/logos/express-protocol.jpg',
+  'unitymarket': 'assets/img/logos/unitymarket.jpg',
+};
+
+const COVERS = {
+  'aconomy': 'assets/img/covers/aconomy-cover.png',
+};
+
 function matches(p, filter) {
   if (filter === 'All') return true;
   if (filter === 'Previous Ventures') return p.status === 'Previous Venture';
@@ -42,9 +53,16 @@ function renderList() {
   const list = projects.filter((p) => matches(p, activeFilter)).sort((a, b) => a.order - b.order);
   listEl.innerHTML = list.map((p, i) => {
     const site = p.links.find((l) => l.type === 'website' || l.type === 'product');
+    const cover = COVERS[p.slug];
+    const logo = LOGOS[p.slug];
+    const coverInner = cover
+      ? `<img src="${cover}" alt="${p.name} product screenshot" style="width:100%;height:100%;object-fit:cover">`
+      : logo
+        ? `<img src="${logo}" alt="${p.name} logo" style="width:96px;height:96px;object-fit:contain">`
+        : `<span class="mark">${initials(p.name)}</span>`;
     return `
       <article class="work-row${i % 2 === 1 ? ' reverse' : ''}">
-        <a href="project.html?slug=${p.slug}" class="cover media-slot" aria-label="${p.name}"><span class="mark">${initials(p.name)}</span></a>
+        <a href="project.html?slug=${p.slug}" class="cover media-slot" aria-label="${p.name}">${coverInner}</a>
         <div>
           <div class="meta-row">
             <span class="year">${p.year}</span>
