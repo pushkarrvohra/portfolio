@@ -164,36 +164,6 @@ export const projects = [
     contribution: ["Founder", "Product thesis", "Regulatory alignment (EU DPP)"],
     lessons: [], metrics: [], links: [],
     related: ["aconomy", "propty"]
-  },
-  {
-    slug: "vanna-protocol", name: "Vanna Protocol", order: 11, featured: true,
-    tagline: "Risk-margin infrastructure built to keep positions out of liquidation.",
-    category: "Blockchain Infrastructure",
-    categories: ["DeFi", "Risk Infrastructure", "AI Agent", "Blockchain"],
-    status: "Developing", role: "Founder and Product Lead", year: "2026",
-    summary: "Under-collateralized positions steered by trading agents through composable credit rails.",
-    overview: "Vanna Protocol is agentic composable credit infrastructure — risk-margin systems designed to keep under-collateralized positions out of liquidation, steered by trading agents through Vanna MCPs. It is in development.",
-    problem: "Under-collateralized credit positions in DeFi are structurally exposed to liquidation cascades with little active risk management.",
-    insight: "Autonomous trading agents can continuously steer risk exposure in a way manual monitoring cannot keep pace with.",
-    solution: "A risk-margin engine where trading agents actively manage under-collateralized positions through composable protocol interfaces.",
-    howItWorks: [], contribution: ["Founder", "Product thesis", "Risk architecture direction"],
-    lessons: [], metrics: [], links: [],
-    related: ["pandora-finance", "vecta-network"]
-  },
-  {
-    slug: "auri", name: "Auri", order: 12, featured: true,
-    tagline: "A programmable-gold neobank for Canada.",
-    category: "Financial Infrastructure",
-    categories: ["Neobank", "Programmable Gold", "Canada", "Financial Technology"],
-    status: "Developing", role: "Founder and Product Lead", year: "2026",
-    summary: "Own real, audited gold — then borrow against it, spend it, or let an AI agent manage it.",
-    overview: "Auri is a programmable-gold neobank concept for the Canadian market. Users own real, audited gold, then can borrow against it, spend it, send it worldwide, or let an AI agent manage it via MCP. It is in development.",
-    problem: "Gold ownership is typically illiquid and disconnected from everyday spending and credit.",
-    insight: "Tokenizing audited physical gold turns a store of value into a spendable, programmable financial instrument.",
-    solution: "A neobank product built around programmable, audited gold ownership with spending, lending and AI-agent management.",
-    howItWorks: [], contribution: ["Founder", "Product thesis", "Market strategy (Canada)"],
-    lessons: [], metrics: [], links: [],
-    related: ["propty", "pandora-finance"]
   }
 ];
 
