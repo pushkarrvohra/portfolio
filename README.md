@@ -13,6 +13,12 @@ python3 -m http.server 4173 --bind 127.0.0.1
 
 Any static file server works; there is no backend.
 
+## Deploy
+
+Static site, no build step — Vercel serves the repo root as-is. Import the
+repo at vercel.com (or run `vercel` from the CLI) and deploy with the
+defaults; `vercel.json` sets long-lived cache headers for fonts/images.
+
 ## Structure
 
 ```
